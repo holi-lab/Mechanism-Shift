@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.venv/
+venv/
+
+# Experiment outputs, caches, and logs
+outputs/
+results/
+logs/
+*.log
+*.out
+*.err
+*.zip
+
+# Model checkpoints & HF caches
+hf-cache/
+**/checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+
+# Large generated HF datasets (keep raw CSVs in data/)
+data/processed/
+
+# Editor / OS
+.DS_Store
+.vscode/
+*.code-workspace

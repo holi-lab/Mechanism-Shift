@@ -1,0 +1,43 @@
+# Diagnostic benchmarks spanning causal (prefix-dominant) and global regimes (§3.2, Appendix A)
+
+tasks:
+  ioi:
+    display_name: "IOI"
+    regime: "causal"
+    full_eval_size: 700
+    circuit_pool_size: 500
+    diffusion_steps:
+      qwen_dream: 1
+      llama_diffullama: 1
+    corruption: "Name/role substitution changing the indirect object while preserving sentence structure."
+
+  greater_than:
+    display_name: "Greater-Than (GT)"
+    regime: "causal"
+    full_eval_size: 700
+    circuit_pool_size: 500
+    diffusion_steps:
+      qwen_dream: 2
+      llama_diffullama: 2
+    corruption: "Reference year shift within the same century (e.g., 1352 -> 1301) preserving continuation format."
+
+  countdown:
+    display_name: "Countdown"
+    regime: "global"
+    full_eval_size: 2500
+    circuit_pool_size: 500
+    diffusion_steps:
+      qwen_dream: 12
+      llama_diffullama: 13
+    corruption: "Target shifted by +1 and source numbers shuffled, keeping solvable instances with equal output length."
+
+  perfectly_aligned_infilling:
+    display_name: "Semantic Infilling (SI)"
+    aliases: ["pai", "si"]
+    regime: "global"
+    full_eval_size: 1000
+    circuit_pool_size: 500
+    diffusion_steps:
+      qwen_dream: 3
+      llama_diffullama: 4
+    corruption: "Constraining surrounding context replaced with a matched semantic contrast while fixing the target span."

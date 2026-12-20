@@ -1,0 +1,41 @@
+# Paired 7B ARM-MDM families and cross-model entropy verification backbone (§3.1, §3.2)
+
+pairs:
+  qwen_dream:
+    label: "Q/D"
+    num_layers: 28
+    arm:
+      name: "Qwen2.5-7B"
+      hf_id: "Qwen/Qwen2.5-7B"
+      hooked_model: "Qwen/Qwen2.5-7B"
+      mode: "ar"
+    mdm:
+      name: "Dream-Base-7B"
+      hf_id: "Dream-org/Dream-v0-Base-7B"
+      hooked_model: "Qwen/Qwen2.5-7B"
+      mode: "dream"
+      history_key: "history"
+      trust_remote_code: true
+
+  llama_diffullama:
+    label: "L/DL"
+    num_layers: 32
+    arm:
+      name: "LLaMA-2-7B"
+      hf_id: "meta-llama/Llama-2-7b-hf"
+      hooked_model: "meta-llama/Llama-2-7b-hf"
+      mode: "ar"
+    mdm:
+      name: "DiffuLLaMA-7B"
+      hf_id: "diffusionfamily/diffullama"
+      hooked_model: "meta-llama/Llama-2-7b-hf"
+      mode: "ddm"
+      history_key: "trajectory_tokens"
+      trust_remote_code: false
+
+entropy_verification:
+  llada:
+    name: "LLaDA-8B-Base"
+    hf_id: "GSAI-ML/LLaDA-8B-Base"
+    mask_token_id: 126336
+    trust_remote_code: true

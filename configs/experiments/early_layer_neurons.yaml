@@ -1,0 +1,15 @@
+# Early-layer neuron activation extraction, NeuronRecord conversion & automated explanation (§4.2.2, Appendix Table 8)
+
+early_layer_neurons:
+  layer_max: 4
+  neuron_start: 0
+  neuron_count: 64
+  max_examples: 64
+  max_positions: 8
+  top_k_most_positive: 50
+  diffusion_steps: 16
+  max_new_tokens: 8
+  explainer:
+    openai_model: "gpt-4o-mini"
+    max_neurons: 64
+    max_concurrent: 4

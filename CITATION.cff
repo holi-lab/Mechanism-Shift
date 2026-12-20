@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this codebase in your research, please cite the EMNLP 2026 paper below."
+title: "Mechanism Shift During Post-training from Autoregressive to Masked Diffusion Language Models"
+type: software
+authors:
+  - family-names: Kong
+    given-names: Injin
+    email: mtkong77@snu.ac.kr
+    affiliation: "Graduate School of Data Science, Seoul National University"
+  - family-names: Lee
+    given-names: Hyoungjoon
+    email: hjoon721@snu.ac.kr
+    affiliation: "Graduate School of Data Science, Seoul National University"
+  - family-names: Jo
+    given-names: Yohan
+    email: yohan.jo@snu.ac.kr
+    affiliation: "Graduate School of Data Science, Seoul National University"
+repository-code: "https://github.com/holi-lab/Mechanism-Shift"
+url: "https://aclanthology.org/2026.emnlp-main.1072/"
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Mechanism Shift During Post-training from Autoregressive to Masked Diffusion Language Models"
+  authors:
+    - family-names: Kong
+      given-names: Injin
+    - family-names: Lee
+      given-names: Hyoungjoon
+    - family-names: Jo
+      given-names: Yohan
+  collection-title: "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing"
+  publisher:
+    name: "Association for Computational Linguistics"
+  year: 2026
+  month: 10
+  start: 24615
+  end: 24643
+  doi: "10.18653/2026.emnlp-main.1072"
+  url: "https://aclanthology.org/2026.emnlp-main.1072/"
